@@ -1022,5 +1022,260 @@ window.FLASHCARDS_DATA = [
       }
     ],
     unifiedSynthesis: "Tước bỏ ảo tưởng về 'thuật toán ma thuật': AI trong chiến trường không cứu rỗi được ai nếu thiếu vắng sàn bệ hạ tầng chịu tải (Bình Đài) cùng hệ thống đường ống phân luồng và quản trị dữ liệu cơ bắp (Số Quản)."
+  },
+  {
+    id: 21,
+    date: "01/12/2026",
+    source: "Alex Karp (Palantir) - Listening-01-12-2026",
+    englishTerm: "The provenance of data",
+    phoneticOrSub: "Số cứ nguyên phổ / Gia phả lưu ký bất khả chối cãi của dữ liệu",
+    quote: "And that allows intelligence, defense and police officials to more accurately track data, the provenance of data and the people they're interested in tracking in accordance with the law.",
+    contextMechanism: "Nâng cấp dữ liệu từ con số vô hồn thành chứng cứ bản thể luận (ontological evidence). Mượn thuật ngữ giám định cổ vật & pháp y 'provenance' để khẳng định mọi thông tin tình báo đều có lai lịch, chuỗi sở hữu và tính hợp pháp không thể chối cãi.",
+    fieldApplication: "Khi anh mua một khu đất phức tạp ở lõi Hoàn Kiếm hay dự án dở dang ở Tây Hồ, điều tối quan trọng không phải là nhìn vào cuốn sổ đỏ hiện tại, mà phải truy vết được Số Cứ Nguyên Phổ—từ nguồn gốc cấp đất thời hợp tác xã, chuỗi biến động thừa kế qua các thế hệ cho đến các biên bản thỏa thuận ngầm, vì chỉ cần một mắt xích bị gãy là khối tài sản nghìn tỷ lập tức bị phong tỏa.",
+    hanVietTerm: "SỐ CỨ NGUYÊN PHỔ",
+    hanTu: "數據源譜",
+    mermaidCode: `flowchart TD
+    S1["<b>SỐ</b><br/><i>(Bó thẻ tre đếm thông tin)</i>"] --> SC["<b>SỐ CỨ (數據)</b><br/>Thông tin định lượng thực địa làm bằng chứng xác thực"]
+    S2["<b>CỨ</b><br/><i>(Tay nắm chặt điểm tựa chứng cứ)</i>"] --> SC
+    
+    SC -- "TRUY VẾT TẬN GỐC RỄ LÀ" --> NP["<b>NGUYÊN PHỔ (源譜)</b><br/>Suối nguồn khởi phát và gia phả lưu ký xuyên suốt"]
+    
+    NP --> N1["<b>NGUYÊN</b><br/><i>(Dòng nước chảy ra từ vách đá)</i>"]
+    NP --> N2["<b>PHỔ</b><br/><i>(Lời ghi chép phả hệ nối liền đời trước)</i>"]`,
+    decompressedChars: [
+      {
+        char: "SỐ",
+        hanTu: "數",
+        soul: "Bó thẻ tre tính toán thông tin",
+        etymology: "Bộ Phác (攵 - gõ đập sắp xếp) + Lâu (đếm các hạt gạo và bó thẻ tre).",
+        worldview: "Sự định lượng hóa thế giới khách quan thành các đơn vị chứng cứ có thể kiểm chứng."
+      },
+      {
+        char: "CỨ",
+        hanTu: "據",
+        soul: "Điểm tựa chứng cứ bất khả lay chuyển",
+        etymology: "Bộ Thủ (扌- bàn tay giữ chặt) + Hổ (虍 - móng cọp cắm xuống đất).",
+        worldview: "Chỗ dựa vững chắc của bằng chứng xác thực trước pháp đình và chiến trường."
+      },
+      {
+        char: "NGUYÊN",
+        hanTu: "源",
+        soul: "Mạch nước ngầm khởi thủy từ vách đá",
+        etymology: "Bộ Thủy (氵 - dòng nước) + Nguyên (原 - suối nguồn tuôn chảy từ hang đá trên cao).",
+        worldview: "Điểm khởi phát đầu tiên của sự vật, nơi dòng thông tin ra đời nguyên bản chưa bị pha tạp."
+      },
+      {
+        char: "PHỔ",
+        hanTu: "譜",
+        soul: "Gia phả ghi chép chuỗi truyền thừa",
+        etymology: "Bộ Ngôn (言 - văn tự ghi chép) + Phổ (普 - chiếu rọi xuyên suốt khắp nơi).",
+        worldview: "Hệ thống phả hệ xâu chuỗi mọi mắt xích sở hữu và lưu ký qua từng thời kỳ không để đứt đoạn."
+      }
+    ],
+    unifiedSynthesis: "Không có chứng cứ nào tồn tại vô căn: Toàn bộ thông tin thực địa (Số Cứ) phải được truy vết ngược về mạch nước khởi thủy và chuỗi gia phả lưu ký minh bạch không thể giả mạo (Nguyên Phổ)."
+  },
+  {
+    id: 22,
+    date: "01/12/2026",
+    source: "Alex Karp (Palantir) - Listening-01-12-2026",
+    englishTerm: "Motley crew [in Silicon Valley]",
+    phoneticOrSub: "Ô hợp tạp đồ / Đám đông kỹ trị hỗn tạp thiếu chính danh",
+    quote: "Do we want a motley crew of people in Silicon Valley who build platforms deciding which institutions work under what conditions, what is the execution?",
+    contextMechanism: "Đòn tước đoạt tính chính danh chính trị (delegitimization) nhắm vào giới Big Tech tự phong mình là 'triết vương'. Giáng cấp các kỹ sư viết mã xuống thành đám đông ô hợp, chắp vá, không có ủy nhiệm dân chủ và không đủ tư cách định đoạt vận mệnh thể chế quốc gia.",
+    fieldApplication: "Tập đoàn gia đình của anh sở hữu lượng tiền mặt khổng lồ thì dứt khoát không thể ủy thác quyết định đầu tư đại đô thị cho một Ô Hợp Tạp Đồ gồm mấy tay môi giới đất lướt sóng và chuyên gia lý thuyết trên mạng—họ giỏi khuấy động truyền thông nhưng hoàn toàn không có tính chính danh hay năng lực chịu trách nhiệm khi thị trường đóng băng.",
+    hanVietTerm: "Ô HỢP TẠP ĐỒ",
+    hanTu: "烏合雜徒",
+    mermaidCode: `flowchart TD
+    O1["<b>Ô</b><br/><i>(Con quạ đen tụ bầy kiếm ăn)</i>"] --> OH["<b>Ô HỢP (烏合)</b><br/>Tụ tập nhất thời vì lợi, hỗn loạn và lập tức tan rã"]
+    O2["<b>HỢP</b><br/><i>(Miệng đậy nắp gộp chung tạm bợ)</i>"] --> OH
+    
+    OH -- "BẢN CHẤT TỔ CHỨC ĐÓ CHỈ LÀ" --> TD["<b>TẠP ĐỒ (雜徒)</b><br/>Đám đồ đệ pha tạp, không kỷ luật và vô phẩm cấp"]
+    
+    TD --> T1["<b>TẠP</b><br/><i>(Mảnh vải vụn đủ màu vá víu)</i>"]
+    TD --> T2["<b>ĐỒ</b><br/><i>(Kẻ đi bộ theo đuôi hỗn tạp)</i>"]`,
+    decompressedChars: [
+      {
+        char: "Ô",
+        hanTu: "烏",
+        soul: "Con quạ đen tụ bầy ồn ào",
+        etymology: "Tượng hình con chim quạ đen tuyền (giống chữ Điểu 鳥 nhưng thiếu nét mắt vì lông đen kịt).",
+        worldview: "Loài chim tụ tập hỗn loạn khi thấy xác thối hoặc lợi nhỏ, không có trật tự bầy đàn bền vững."
+      },
+      {
+        char: "HỢP",
+        hanTu: "合",
+        soul: "Gộp chung tạm bợ thiếu gắn kết",
+        etymology: "Nắp đậy (亼) úp lên cái miệng (Khẩu 口).",
+        worldview: "Sự kết hợp bề ngoài mang tính thời vụ, gặp biến cố hay áp lực sinh tử sẽ lập tức tan đàn xẻ nghé."
+      },
+      {
+        char: "TẠP",
+        hanTu: "雜",
+        soul: "Vải vụn nhiều màu vá víu lộn xộn",
+        etymology: "Bộ Y (衣 - áo vải) + Tập (集 - chim đậu đầy cây hỗn độn).",
+        worldview: "Sự pha trộn tạp nham không đồng nhất về lý tưởng, xuất thân hay chuẩn mực đạo đức."
+      },
+      {
+        char: "ĐỒ",
+        hanTu: "徒",
+        soul: "Kẻ đi bộ theo đuôi không thực quyền",
+        etymology: "Bộ Xích (彳 - bước chân) + Tẩu (走 - chạy theo sau).",
+        worldview: "Đám người đi theo số đông, không có vị thế chủ nhân hay trách nhiệm gánh vác vận mệnh đại cục."
+      }
+    ],
+    unifiedSynthesis: "Lột sạch hào quang 'triết vương công nghệ': Giới lãnh đạo nền tảng chỉ biết viết mã thực chất chỉ là một đám đông tụ tập tạm bợ không kỷ luật (Ô Hợp), chắp vá hỗn tạp và vô chính danh trước an ninh quốc gia (Tạp Đồ)."
+  },
+  {
+    id: 23,
+    date: "01/12/2026",
+    source: "Alex Karp (Palantir) - Listening-01-12-2026",
+    englishTerm: "Devoid of cultural norms",
+    phoneticOrSub: "Vong bản thất củ / Đứt gãy hoàn toàn khỏi chuẩn mực văn hóa gốc",
+    quote: "These small number of people living on a island that seems to be devoid of any of the cultural norms that the rest of us tend to share should make these decisions...",
+    contextMechanism: "Tấn công sự tha hóa xã hội học của tầng lớp tinh hoa công nghệ sống trong bong bóng ảo tưởng ('hòn đảo biệt lập'). Định khung họ là những kẻ mất gốc, hoàn toàn trống rỗng các giá trị văn hóa gắn kết cộng đồng nên không có tư cách phán xét quyết định sinh tử của đại đa số.",
+    fieldApplication: "Nhiều quỹ đầu tư ngoại và doanh nghiệp miền khác đổ bộ ra Hà Nội làm dự án bất động sản nhanh chóng sa lầy vì tư duy của họ hoàn toàn Vong Bản Thất Củ—họ chỉ chăm chăm nhìn vào bảng tính Excel mà không hiểu được chiều sâu quan hệ gia tộc, văn hóa ngầm của phố phường và cách thức vận hành của trật tự quyền lực bản địa.",
+    hanVietTerm: "VONG BẢN THẤT CỦ",
+    hanTu: "忘本失矩",
+    mermaidCode: `flowchart TD
+    V1["<b>VONG</b><br/><i>(Chết mất khỏi tâm trí)</i>"] --> VB["<b>VONG BẢN (忘本)</b><br/>Quên sạch cội rễ sinh thành, đứt lìa khỏi gốc đất cộng đồng"]
+    V2["<b>BẢN</b><br/><i>(Gốc rễ cây cắm sâu vào lòng đất)</i>"] --> VB
+    
+    VB -- "HỆ QUẢ NHẬN THỨC TẤT YẾU LÀ" --> TC["<b>THẤT CỦ (失矩)</b><br/>Đánh rơi chiếc thước vuông chuẩn mực đạo lý chung"]
+    
+    TC --> T1["<b>THẤT</b><br/><i>(Tuột rơi khỏi lòng bàn tay)</i>"]
+    TC --> T2["<b>CỦ</b><br/><i>(Thước vuông đo góc chuẩn xác)</i>"]`,
+    decompressedChars: [
+      {
+        char: "VONG",
+        hanTu: "忘",
+        soul: "Chết lịm biến mất khỏi tâm thức",
+        etymology: "Chữ Vong (亡 - tiêu biến, chết) đặt trên chữ Tâm (心 - trái tim, tâm trí).",
+        worldview: "Sự xóa sạch ký ức và tình cảm gắn bó khỏi trái tim, trở nên vô cảm và xa lạ với nguồn cội."
+      },
+      {
+        char: "BẢN",
+        hanTu: "本",
+        soul: "Gốc rễ cây cổ thụ bám đất",
+        etymology: "Chữ Mộc (木 - thân cây) với một nét gạch ngang nhấn mạnh phần rễ sâu dưới lòng đất.",
+        worldview: "Nền tảng cội rễ nuôi sống toàn bộ thân cành; mất gốc thì cành lá dù xanh tốt cũng chỉ là vật vô hồn sắp héo."
+      },
+      {
+        char: "THẤT",
+        hanTu: "失",
+        soul: "Tuột rơi mất kiểm soát khỏi tay",
+        etymology: "Bàn tay mở rộng để rơi mất vật quý đang nắm giữ.",
+        worldview: "Sự khiếm khuyết, trống rỗng hoàn toàn do tự tay đánh mất điểm tựa giá trị."
+      },
+      {
+        char: "CỦ",
+        hanTu: "矩",
+        soul: "Chiếc thước vuông vạch khuôn phép",
+        etymology: "Bộ Thỉ (矢 - mũi tên thẳng) + Cự (巨 - chiếc thước góc vuông của người thợ mộc).",
+        worldview: "Chuẩn mực văn hóa, quy tắc đạo lý bất thành văn giữ cho xã hội vận hành ngay ngắn và công chính."
+      }
+    ],
+    unifiedSynthesis: "Sống cô lập trên hòn đảo bong bóng kỹ trị: Tự cắt đứt khỏi cội rễ sinh thành của đại chúng (Vong Bản) dẫn tới việc đánh rơi toàn bộ thước đo chuẩn mực văn hóa và đạo lý cộng đồng (Thất Củ)."
+  },
+  {
+    id: 24,
+    date: "01/12/2026",
+    source: "Alex Karp (Palantir) - Listening-01-12-2026",
+    englishTerm: "See a lack of complexity",
+    phoneticOrSub: "Thiển giản manh cơ / Ảo tưởng đơn giản hóa trước ma trận thực tại",
+    quote: "We avoid hiring people that would look at a complex issue and see a lack of complexity.",
+    contextMechanism: "Thiết lập chuẩn mực nhận thức luận nghịch lý: Căn bệnh trí tuệ nguy hiểm nhất không phải sự ngu dốt, mà là ảo tưởng về sự đơn giản (reductionist blindness). Kẻ nhìn vào xung đột bi kịch của thực tại mà chỉ thấy khẩu hiệu trắng/đen đơn giản chính là kẻ mù lòa nguy hiểm nhất.",
+    fieldApplication: "Thương vụ thâu tóm khu đất vàng nội đô này đan xen chằng chịt giữa pháp lý chuyển đổi, áp lực giải phóng mặt bằng và các cam kết lợi ích ngầm; sai lầm lớn nhất của các nhà đầu tư non tay là bước vào một thế cờ hiểm hóc rồi rơi vào trạng thái Thiển Giản Manh Cơ, để rồi khi các nút thắt thực tế phát lộ thì dòng tiền đã kẹt cứng không thể thoái lui.",
+    hanVietTerm: "THIỂN GIẢN MANH CƠ",
+    hanTu: "淺簡盲機",
+    mermaidCode: `flowchart TD
+    T1["<b>THIỂN</b><br/><i>(Vũng nước nông cạn bề mặt)</i>"] --> TG["<b>THIỂN GIẢN (淺簡)</b><br/>Tư duy nông cạn, cắt gọt thực tại thành khẩu hiệu giản đơn"]
+    T2["<b>GIẢN</b><br/><i>(Thẻ tre rút gọn lược bỏ chi tiết)</i>"] --> TG
+    
+    TG -- "DẪN TỚI TRẠNG THÁI TỬ HUYỆT LÀ" --> MC["<b>MANH CƠ (盲機)</b><br/>Mù lòa hoàn toàn trước cơ cấu phức tạp và lẫy nỏ sinh tử"]
+    
+    MC --> M1["<b>MANH</b><br/><i>(Đôi mắt mất ánh sáng thị lực)</i>"]
+    MC --> M2["<b>CƠ</b><br/><i>(Lẫy nỏ vi tế đan cài chằng chịt)</i>"]`,
+    decompressedChars: [
+      {
+        char: "THIỂN",
+        hanTu: "淺",
+        soul: "Vũng nước nông cạn hời hợt",
+        etymology: "Bộ Thủy (氵 - nước) + Tiền (戔 - vết tích nhỏ nhoi, nông cạn).",
+        worldview: "Nhìn lướt qua bề mặt mà ngỡ đã thấu đáy, không đủ chiều sâu để nhận biết những dòng chảy ngầm bên dưới."
+      },
+      {
+        char: "GIẢN",
+        hanTu: "簡",
+        soul: "Thẻ tre lược giản hóa vấn đề",
+        etymology: "Bộ Trúc (竹 - thẻ tre) + Gian (間 - khoảng trống tách rời).",
+        worldview: "Cắt gọt thô bạo sự phức tạp đa chiều của thực tại thành những công thức nhị nguyên trắng - đen ngây thơ."
+      },
+      {
+        char: "MANH",
+        hanTu: "盲",
+        soul: "Đôi mắt mù lòa mất tri giác",
+        etymology: "Chữ Vong (亡 - mất hẳn) đặt trên chữ Mục (目 - con mắt).",
+        worldview: "Sự mù lòa nhận thức luận: nhìn thẳng vào hiểm họa mà không thấy hiểm họa tồn tại."
+      },
+      {
+        char: "CƠ",
+        hanTu: "機",
+        soul: "Lẫy nỏ vi tế của ma trận thực tại",
+        etymology: "Bộ Mộc (木 - khung gỗ) + Cơ (幾 - những sợi tơ vi tế đan cài).",
+        worldview: "Cấu trúc chằng chịt của các xung lực lợi ích và điểm kích hoạt sinh tử ẩn sau mọi bài toán chiến lược."
+      }
+    ],
+    unifiedSynthesis: "Loại bỏ thẳng tay những kẻ mắc bệnh ảo tưởng đơn giản: Nhìn ma trận xung đột đa chiều bằng lăng kính nông cạn rút gọn (Thiển Giản) tất yếu dẫn tới sự mù lòa trước các lẫy nỏ sinh tử của hiện thực (Manh Cơ)."
+  },
+  {
+    id: 25,
+    date: "01/12/2026",
+    source: "Alex Karp (Palantir) - Listening-01-12-2026",
+    englishTerm: "The operational level",
+    phoneticOrSub: "Tác chiến thực tầng / Tầng vận hành cốt lõi vượt lên mọi nhiệm kỳ",
+    quote: "We work at the operational level, so the people who buy who use our software and ultimately procure it are the people on the front line... in my experience, those people outlast any administration...",
+    contextMechanism: "Giải ảo sân khấu chính trường dân chủ: Tổng thống hay các cuộc bầu cử chỉ là lớp kịch nghệ thượng tầng thay đổi mỗi 4 năm. Quyền lực duy trì sự sống còn của đế chế nằm ở tầng tác chiến thực địa—nơi các sĩ quan tiền tuyến cắm rễ sâu và trường tồn vượt qua mọi nhiệm kỳ.",
+    fieldApplication: "Dù chu kỳ chính sách có đảo chiều hay bộ máy nhân sự các sở ban ngành của thành phố có thay đổi qua các nhiệm kỳ, thì những mối quan hệ và tài sản mà anh em mình cắm rễ được ở Tác Chiến Thực Tầng—tức là tầng kỹ thuật, pháp lý chuyên sâu và hạ tầng vận hành cốt lõi—mới là những thành trì bất khả xâm phạm và sống sót qua mọi biến động.",
+    hanVietTerm: "TÁC CHIẾN THỰC TẦNG",
+    hanTu: "作戰實層",
+    mermaidCode: `flowchart TD
+    T1["<b>TÁC</b><br/><i>(Đứng dậy trực tiếp thi hành)</i>"] --> TC["<b>TÁC CHIẾN (作戰)</b><br/>Hành động giao tranh thực địa tại tiền tuyến khốc liệt"]
+    T2["<b>CHIẾN</b><br/><i>(Vũ khí giao phong trực diện)</i>"] --> TC
+    
+    TC -- "CẮM RỄ VĨNH CỬU TẠI" --> TT["<b>THỰC TẦNG (實層)</b><br/>Tầng nền vật chất cốt lõi bất biến qua mọi triều đại"]
+    
+    TT --> TH1["<b>THỰC</b><br/><i>(Mái nhà chắc đặc sờ nắm được)</i>"]
+    TT --> TH2["<b>TẦNG</b><br/><i>(Nền móng xếp lớp kiên cố bất di)</i>"]`,
+    decompressedChars: [
+      {
+        char: "TÁC",
+        hanTu: "作",
+        soul: "Đứng dậy trực tiếp thi hành công vụ",
+        etymology: "Bộ Nhân (亻 - con người) + Sạ (乍 - khởi phát hành động tức thì).",
+        worldview: "Không ngồi bàn giấy nói suông, trực tiếp xắn tay vận hành bộ máy thực địa."
+      },
+      {
+        char: "CHIẾN",
+        hanTu: "戰",
+        soul: "Giao phong trực diện nơi tiền tuyến",
+        etymology: "Chữ Đơn (單 - chiếc khiên/cờ hiệu) + Qua (戈 - cây giáo chiến trận).",
+        worldview: "Vị trí đối đầu sinh tử trực tiếp ngoài chiến hào, nơi mọi sai lầm đều trả giá bằng máu."
+      },
+      {
+        char: "THỰC",
+        hanTu: "實",
+        soul: "Giá trị chắc đặc bất khả hư ảo",
+        etymology: "Mái nhà (宀) chứa đầy tiền của (Quán 毌 + Bối 貝).",
+        worldview: "Tầng nền vật chất thực tế duy trì cỗ máy quốc gia, đối lập với lớp bọt sóng chính trị phù phiếm."
+      },
+      {
+        char: "TẦNG",
+        hanTu: "層",
+        soul: "Cấu trúc nền tảng xếp lớp kiên cố",
+        etymology: "Bộ Thi (尸 - kiến trúc) + Tằng (曾 - nhiều lớp chồng lên nhau vững chắc).",
+        worldview: "Tầng bậc nền móng sâu thẳm của thể chế, trường tồn bất biến bất chấp sự thay đổi của các chính quyền ngắn hạn."
+      }
+    ],
+    unifiedSynthesis: "Đứng trên mọi chu kỳ bầu cử phù phiếm: Cắm rễ trực tiếp vào lực lượng tiền tuyến đang vận hành giao tranh (Tác Chiến) tại tầng nền cốt lõi trường tồn bất biến của nhà nước (Thực Tầng)."
   }
 ];
