@@ -1277,5 +1277,260 @@ window.FLASHCARDS_DATA = [
       }
     ],
     unifiedSynthesis: "Đứng trên mọi chu kỳ bầu cử phù phiếm: Cắm rễ trực tiếp vào lực lượng tiền tuyến đang vận hành giao tranh (Tác Chiến) tại tầng nền cốt lõi trường tồn bất biến của nhà nước (Thực Tầng)."
+  },
+  {
+    id: 26,
+    date: "02/12/2026",
+    source: "Alex Karp (The Technological Republic) - Listening-02-12-2026",
+    englishTerm: "Breaking the pendulum swing",
+    phoneticOrSub: "Đoạn trục chung bài / Đập gãy quy luật chu kỳ quay đầu",
+    quote: "There's a sense that people have that there's a pendulum swing... they'll tell you there's going to be a pendulum swing back. But AI is actually breaking the pendulum swing... there is not going to be a swing back.",
+    contextMechanism: "Tấn công mô hình tư duy chu kỳ cổ điển (hết suy thì thịnh, con lắc tự khắc đảo chiều). Tuyên bố bước chuyển pha bản thể luận của AI là một vector một chiều vĩnh viễn: trục dao động đã gãy, không có sự quay đầu nào để giải cứu những kẻ ngồi chờ thời thế xoay vần.",
+    fieldApplication: "Nhiều đại gia Hà Nội đang ôm đất dự án ven đô với niềm tin ngây thơ rằng thị trường sắp đảo chiều theo chu kỳ cũ, nhưng họ không hiểu rằng những biến số cấu trúc của Luật Đất đai mới và việc kiểm soát chặt dòng tín dụng đang Đoạn Trục Chung Bài—sẽ không có một con lắc chu kỳ nào dao động ngược trở lại để giải cứu thanh khoản cho những khối tài sản không tạo ra giá trị thực.",
+    hanVietTerm: "ĐOẠN TRỤC CHUNG BÀI",
+    hanTu: "斷軸鐘擺",
+    mermaidCode: `flowchart TD
+    D1["<b>ĐOẠN</b><br/><i>(Rìu chiến chặt đứt bó tơ)</i>"] --> DT["<b>ĐOẠN TRỤC (斷軸)</b><br/>Chặt gãy trục xoay vĩnh viễn, triệt tiêu khả năng quay đầu"]
+    D2["<b>TRỤC</b><br/><i>(Thanh sắt xuyên tâm bánh xe)</i>"] --> DT
+    
+    DT -- "CHẤM DỨT VĨNH VIỄN QUY LUẬT" --> CB["<b>CHUNG BÀI (鐘擺)</b><br/>Con lắc đồng hồ chu kỳ dao động qua lại giữa hai cực"]
+    
+    CB --> C1["<b>CHUNG</b><br/><i>(Chuông đồng đo nhịp thời gian)</i>"]
+    CB --> C2["<b>BÀI</b><br/><i>(Tay xua đẩy đung đưa qua lại)</i>"]`,
+    decompressedChars: [
+      {
+        char: "ĐOẠN",
+        hanTu: "斷",
+        soul: "Rìu sắc chặt đứt lìa không thể nối",
+        etymology: "Bốn bó tơ rối rắm bị cắt đứt (Tuyệt 絕) + Cân (斤 - lưỡi rìu chiến trận).",
+        worldview: "Hành động dứt khoát chặt lìa hoàn toàn mạch nối với quá khứ, tạo ra bước ngoặt một chiều bất khả đảo ngược."
+      },
+      {
+        char: "TRỤC",
+        hanTu: "軸",
+        soul: "Thanh sắt xuyên tâm định hướng xoay",
+        etymology: "Bộ Xa (車 - cỗ xe) + Do (由 - tâm điểm khởi phát chuyển động).",
+        worldview: "Trục cốt lõi giữ cho hệ thống dao động theo quỹ đạo cũ; một khi trục gãy thì toàn bộ cơ chế chu kỳ sụp đổ."
+      },
+      {
+        char: "CHUNG",
+        hanTu: "鐘",
+        soul: "Chuông đồng ngân vang nhịp thời gian",
+        etymology: "Bộ Kim (金 - kim loại đúc chuông) + Đồng (童 - tiếng ngân vọng).",
+        worldview: "Cỗ máy đong đếm thời gian và nhịp điệu tuần hoàn của trật tự cũ."
+      },
+      {
+        char: "BÀI",
+        hanTu: "擺",
+        soul: "Bàn tay xua đẩy đung đưa qua lại",
+        etymology: "Bộ Thủ (扌- bàn tay) + Bãi (罷 - xua đi, đẩy qua lại).",
+        worldview: "Sự dao động lặp đi lặp lại giữa hai thái cực (Tả - Hữu, Thịnh - Suy) trong tâm thức chờ thời thụ động."
+      }
+    ],
+    unifiedSynthesis: "Đập tan ảo tưởng ngồi chờ thời thế xoay vần: Bước nhảy vọt của công nghệ đã chặt gãy thanh trục xoay (Đoạn Trục) của con lắc đồng hồ lịch sử (Chung Bài), mở ra kỷ nguyên một chiều không bao giờ quay đầu."
+  },
+  {
+    id: 27,
+    date: "02/12/2026",
+    source: "Alex Karp (The Technological Republic) - Listening-02-12-2026",
+    englishTerm: "Pagan religion",
+    phoneticOrSub: "Ngoại giáo cuồng tế / Tín ngưỡng cuồng tín thiêu rụi trật tự thực",
+    quote: "We had essentially, we had a pagan religion that is infiltrated our universities. And that pagan religion basically says everything that's good about America, everything that actually works is ipso facto bad.",
+    contextMechanism: "Triệu hồi thuật ngữ thần học để tước đoạt tính duy lý của các trào lưu phản-phương-Tây. Vạch trần chúng không phải là tranh luận học thuật, mà là một tín ngưỡng ngoại giáo cuồng tín phi lý trí: coi mọi thiết chế đang vận hành hiệu quả là tội lỗi và tìm cách tế lễ hủy diệt chúng.",
+    fieldApplication: "Cái trào lưu vẽ ra các siêu dự án nghỉ dưỡng sinh thái chữa lành với giá trên trời nhưng hạ tầng bỏ hoang đang biến thành một thứ Ngoại Giáo Cuồng Tế trong giới đầu tư—nó ru ngủ khách hàng bằng những giáo điều màu mè viển vông trong khi cố tình che giấu sự thật trần trụi là dự án không có khả năng tạo ra nổi một đồng dòng tiền khai thác.",
+    hanVietTerm: "NGOẠI GIÁO CUỒNG TẾ",
+    hanTu: "外教狂祭",
+    mermaidCode: `flowchart TD
+    N1["<b>NGOẠI</b><br/><i>(Bói toán trong đêm tối ngoài thành)</i>"] --> NG["<b>NGOẠI GIÁO (外教)</b><br/>Tà thuyết đứng ngoài ánh sáng duy lý và trật tự thực tại"]
+    N2["<b>GIÁO</b><br/><i>(Roi vọt ép buộc tuân theo giáo điều)</i>"] --> NG
+    
+    NG -- "HÀNH VI HỦY DIỆT BẢN CHẤT LÀ" --> CT["<b>CUỒNG TẾ (狂祭)</b><br/>Điên cuồng đem giá trị thực tế làm vật tế thần hư vô"]
+    
+    CT --> C1["<b>CUỒNG</b><br/><i>(Thú dữ mất lý trí gào thét)</i>"]
+    CT --> C2["<b>TẾ</b><br/><i>(Tay dâng thịt máu lên bàn thờ)</i>"]`,
+    decompressedChars: [
+      {
+        char: "NGOẠI",
+        hanTu: "外",
+        soul: "Bói toán mê tín trong đêm tối ngoài ranh giới",
+        etymology: "Chữ Tịch (夕 - buổi tối mờ mịt) + Bốc (卜 - xem quẻ bói toán).",
+        worldview: "Những thứ đứng bên ngoài khuôn khổ chính thống và ánh sáng lý trí, thuộc về vùng tối của mê tín dị đoan."
+      },
+      {
+        char: "GIÁO",
+        hanTu: "教",
+        soul: "Roi vọt ép buộc truyền thụ giáo điều",
+        etymology: "Bộ Phác (攵 - tay cầm roi) + Hiếu (孝 - kẻ dưới cúi đầu vâng phục).",
+        worldview: "Hệ thống tín điều áp đặt bằng sự cuồng tín tập thể, không cho phép phản biện bằng thực nghiệm."
+      },
+      {
+        char: "CUỒNG",
+        hanTu: "狂",
+        soul: "Cơn điên loạn mất hết lý trí",
+        etymology: "Bộ Khuyển (犭- con chó dữ) + Vương (王 - tự xưng làm chúa tể).",
+        worldview: "Sự phấn khích điên cuồng phi lý trí, sẵn sàng cắn xé chính những thiết chế đang nuôi sống mình."
+      },
+      {
+        char: "TẾ",
+        hanTu: "祭",
+        soul: "Dâng thịt máu tế lễ thần linh hư vô",
+        etymology: "Miếng thịt máu (Nhục ⺼) + Bàn tay (Hựu 又) dâng lên bàn thờ (Thị 示).",
+        worldview: "Nghi thức tàn khốc đem những thành tựu thực tế đang vận hành tốt ra thiêu rụi để hiến tế cho ảo tưởng đạo đức."
+      }
+    ],
+    unifiedSynthesis: "Tước sạch vỏ bọc tranh luận học thuật: Lột trần các trào lưu phủ nhận thành tựu thực tiễn chỉ là một thứ tà thuyết phi lý trí (Ngoại Giáo) chuyên đi hiến tế mọi trật tự đang vận hành hiệu quả cho ảo tưởng hư vô (Cuồng Tế)."
+  },
+  {
+    id: 28,
+    date: "02/12/2026",
+    source: "Alex Karp (The Technological Republic) - Listening-02-12-2026",
+    englishTerm: "Legitimacy crisis",
+    phoneticOrSub: "Chính thống băng nguy / Khủng hoảng sụp đổ tính chính danh thể chế",
+    quote: "It leads to a situation where you get a complete corrosion of all institutions and to a legitimacy crisis. So no one actually believes anyone's an expert.",
+    contextMechanism: "Dẫn dụng khái niệm Legitimationskrise của Jürgen Habermas: Khi các định chế tiêu tốn tài nguyên khổng lồ nhưng mất năng lực giải quyết bài toán thực tế, niềm tin xã hội sụp đổ hoàn toàn. Danh hiệu 'chuyên gia' biến thành giấy vụn; tính chính danh giờ chỉ đến từ kết quả vật lý trên thực địa.",
+    fieldApplication: "Sau hàng loạt vụ đóng băng trái phiếu và dự án chậm tiến độ, toàn bộ hệ sinh thái môi giới và thẩm định bất động sản tại Hà Nội đang đối mặt với một Chính Thống Băng Nguy sâu sắc—khách hàng tài phiệt như anh giờ đây không còn tin vào các báo cáo nghiên cứu bóng bẩy của các sàn danh tiếng nữa, mà chỉ tin vào pháp lý cầm tay và năng lực chịu lực tài chính thực tế của chủ đầu tư.",
+    hanVietTerm: "CHÍNH THỐNG BĂNG NGUY",
+    hanTu: "正統崩危",
+    mermaidCode: `flowchart TD
+    C1["<b>CHÍNH</b><br/><i>(Đứng ngay ngắn trên vạch chuẩn)</i>"] --> CT["<b>CHÍNH THỐNG (正統)</b><br/>Tính chính danh và uy tín quyền lực được xã hội thừa nhận"]
+    C2["<b>THỐNG</b><br/><i>(Sợi tơ cái nối liền muôn mối)</i>"] --> CT
+    
+    CT -- "ĐANG RƠI VÀO TRẠNG THÁI" --> BN["<b>BĂNG NGUY (崩危)</b><br/>Núi đá sụp lở ầm ầm trên bờ vực thẳm sụp đổ"]
+    
+    BN --> B1["<b>BĂNG</b><br/><i>(Núi cao đổ sập tan tành)</i>"]
+    BN --> B2["<b>NGUY</b><br/><i>(Người đứng chênh vênh mép vực)</i>"]`,
+    decompressedChars: [
+      {
+        char: "CHÍNH",
+        hanTu: "正",
+        soul: "Đứng vững trên lằn ranh chuẩn mực",
+        etymology: "Một nét ngang trên cùng (Nhất 一 - mục tiêu tối cao) + Chỉ (止 - bàn chân dừng lại đúng chỗ).",
+        worldview: "Sự hợp pháp, chính đáng và ngay thẳng làm nền tảng cho quyền uy của một thiết chế."
+      },
+      {
+        char: "THỐNG",
+        hanTu: "統",
+        soul: "Sợi dây chủ đạo kết nối niềm tin",
+        etymology: "Bộ Mịch (糸 - sợi tơ) + Sung (充 - đầy tràn, thống nhất).",
+        worldview: "Mạch truyền thừa uy tín và năng lực điều phối được toàn xã hội thừa nhận và tuân phục."
+      },
+      {
+        char: "BĂNG",
+        hanTu: "崩",
+        soul: "Núi đá cao vút đổ sập tan tành",
+        etymology: "Bộ Sơn (山 - ngọn núi) + Bằng (朋 - hai dãy đá vỡ đôi sụp xuống).",
+        worldview: "Sự sụp đổ dây chuyền mang tính hủy diệt của những định chế tưởng chừng bất khả xâm phạm."
+      },
+      {
+        char: "NGUY",
+        hanTu: "危",
+        soul: "Đứng chênh vênh trên mép vực thẳm",
+        etymology: "Hình người (Nhân) đứng trên vách núi dựng đứng (Hán 厂) cúi nhìn xuống vực sâu.",
+        worldview: "Trạng thái hiểm nghèo sinh tử, chỉ một cơn gió nhẹ là toàn bộ lâu đài danh vọng rơi xuống vực."
+      }
+    ],
+    unifiedSynthesis: "Khi các 'chuyên gia' và định chế danh tiếng từ bỏ năng lực giải quyết bài toán thực địa, sợi dây uy tín và quyền lực hợp pháp (Chính Thống) lập tức rạn nứt và đổ sập dây chuyền trên bờ vực thẳm (Băng Nguy)."
+  },
+  {
+    id: 29,
+    date: "02/12/2026",
+    source: "Alex Karp (The Technological Republic) - Listening-02-12-2026",
+    englishTerm: "Software-defined world",
+    phoneticOrSub: "Nhuyễn thể định giới / Thế giới vật lý bị lập trình bởi phần mềm",
+    quote: "Now we are in a software-defined world and the nation that leads software is the USA. And then so that what does that mean for all institutions? What it means that institutions have to actually live up to their core mandate.",
+    contextMechanism: "Nâng cấp khái niệm kiến trúc mạng (SDN) thành bản thể luận vĩ mô của thực tại: Thế giới hiện đại không còn được quyết định bởi khối lượng bê tông hay sắt thép, mà mọi cấu trúc vật lý đều là thực thể thụ động được điều khiển bởi các lớp trừu tượng phần mềm. Kẻ nắm mã nguồn nắm quyền sinh sát vật lý.",
+    fieldApplication: "Nếu anh rót hàng trăm tỷ xây một tòa nhà văn phòng ở Cầu Giấy hay Tây Hồ mà chỉ tư duy theo kiểu cho thuê diện tích sàn bê tông truyền thống thì sẽ nhanh chóng lỗi thời, bởi vì chúng ta đã bước vào một kỷ nguyên Nhuyễn Thể Định Giới—giá trị định giá và biên lợi nhuận của bất động sản thương mại cao cấp giờ đây được quyết định bởi hạ tầng quản trị số và năng lực tối ưu hóa dòng tiền vận hành ngầm bên trong nó.",
+    hanVietTerm: "NHUYỄN THỂ ĐỊNH GIỚI",
+    hanTu: "軟體定界",
+    mermaidCode: `flowchart TD
+    N1["<b>NHUYỄN</b><br/><i>(Bánh xe bọc da mềm mại linh hoạt)</i>"] --> NT["<b>NHUYỄN THỂ (軟體)</b><br/>Lớp mã nguồn phần mềm vô hình nhưng nắm quyền điều phối"]
+    N2["<b>THỂ</b><br/><i>(Khung xương cấu trúc thực thể)</i>"] --> NT
+    
+    NT -- "CHI PHỐI VÀ ẤN ĐỊNH TRẬT TỰ LÊN" --> DG["<b>ĐỊNH GIỚI (定界)</b><br/>Toàn bộ cõi giới vật lý, cương thổ và hạ tầng cứng"]
+    
+    DG --> D1["<b>ĐỊNH</b><br/><i>(Đặt chân ấn định trật tự bất di)</i>"]
+    DG --> D2["<b>GIỚI</b><br/><i>(Cương vực bờ cõi thực tại vật chất)</i>"]`,
+    decompressedChars: [
+      {
+        char: "NHUYỄN",
+        hanTu: "軟",
+        soul: "Bánh xe bọc da mềm mại cơ động",
+        etymology: "Bộ Xa (車 - bánh xe) + Khiếm (欠 - hơi thở/sự uyển chuyển).",
+        worldview: "Tính linh hoạt, phi vật chất cứng nhắc, có khả năng lập trình và tái cấu trúc tức thời để thích ứng mọi chiến trường."
+      },
+      {
+        char: "THỂ",
+        hanTu: "體",
+        soul: "Hệ thống cấu trúc bản nguyên",
+        etymology: "Bộ Cốt (骨 - khung xương) + Lễ (豊 - đồ tế khí quy củ).",
+        worldview: "Thực thể kiến trúc logic (Software) tuy vô hình nhưng đóng vai trò bộ não và hệ thần kinh trung ương."
+      },
+      {
+        char: "ĐỊNH",
+        hanTu: "定",
+        soul: "Ấn định trật tự bất khả lay chuyển",
+        etymology: "Dưới mái nhà (Miên 宀) đặt ngay ngắn bàn chân (Chính 疋).",
+        worldview: "Quyền năng tối thượng ra lệnh, định hình và khóa chặt trạng thái vận hành của đối tượng bên dưới."
+      },
+      {
+        char: "GIỚI",
+        hanTu: "界",
+        soul: "Cõi giới vật lý và cương thổ thực tại",
+        etymology: "Bộ Điền (田 - ruộng đất vật chất) + Giới (介 - lằn ranh phân định).",
+        worldview: "Toàn bộ thế giới hữu hình (biên giới, vũ khí, hạ tầng, dòng tiền) chịu sự điều phối tuyệt đối từ lớp mã nguồn."
+      }
+    ],
+    unifiedSynthesis: "Sắt thép và bê tông chỉ còn là xác thịt thụ động: Quyền sinh sát đối với toàn bộ cõi giới vật lý và cương thổ thực tại (Định Giới) giờ đây nằm trọn trong tay kẻ nắm giữ hệ thần kinh mã nguồn phần mềm (Nhuyễn Thể)."
+  },
+  {
+    id: 30,
+    date: "02/12/2026",
+    source: "Alex Karp (The Technological Republic) - Listening-02-12-2026",
+    englishTerm: "Core mandate",
+    phoneticOrSub: "Hạch tâm chính mệnh / Sứ mệnh sinh tồn nguyên bản của định chế",
+    quote: "What it means that institutions have to actually live up to their core, their core mandate. So a country has to have a border, the educational institutions have to work. The military actually has to be scary.",
+    contextMechanism: "Phẫu thuật sự tha hóa của các tổ chức hiện đại: Định chế không tồn tại để tự nuôi bộ máy quan liêu hay diễn kịch đạo đức, mà tồn tại vì một chức năng sinh tử nguyên bản (quân đội phải khiến kẻ thù khiếp sợ, biên giới phải ngăn chặn được xâm nhập, trường học phải tạo ra năng lực thực chiến).",
+    fieldApplication: "Bất động sản lõi Hoàn Kiếm và Ba Đình luôn giữ vị thế vua về giá trị tài sản bởi vì nó phục vụ chính xác Hạch Tâm Chính Mệnh của một khối tài sản truyền đời: dòng tiền khai thác thương mại có ngay lập tức và tính phòng thủ sinh tồn tuyệt đối trước mọi biến động chính sách.",
+    hanVietTerm: "HẠCH TÂM CHÍNH MỆNH",
+    hanTu: "核心正命",
+    mermaidCode: `flowchart TD
+    H1["<b>HẠCH</b><br/><i>(Hạt nhân cứng nhất bên trong quả)</i>"] --> HT["<b>HẠCH TÂM (核心)</b><br/>Lõi trung tâm bất khả xâm phạm quyết định sự sống"]
+    H2["<b>TÂM</b><br/><i>(Trái tim sinh tử điều phối máu)</i>"] --> HT
+    
+    HT -- "QUYẾT ĐỊNH TÍNH CHÍNH DANH QUA" --> CM["<b>CHÍNH MỆNH (正命)</b><br/>Mệnh lệnh nguyên bản và sứ mệnh sinh tồn tối thượng"]
+    
+    CM --> C1["<b>CHÍNH</b><br/><i>(Đứng thẳng không chệch hướng)</i>"]
+    CM --> C2["<b>MỆNH</b><br/><i>(Miệng ban phát quân lệnh tối cao)</i>"]`,
+    decompressedChars: [
+      {
+        char: "HẠCH",
+        hanTu: "核",
+        soul: "Hạt nhân cứng rắn giữ mầm sống",
+        etymology: "Bộ Mộc (木 - cây cối) + Hợi (亥 - mầm sống nguyên thủy ẩn sâu trong vỏ cứng).",
+        worldview: "Phần lõi cô đặc nhất bên trong quả cứng; mất phần hạch thì toàn bộ vỏ bọc bên ngoài chỉ là xác rỗng."
+      },
+      {
+        char: "TÂM",
+        hanTu: "心",
+        soul: "Trái tim trung tâm sinh mệnh",
+        etymology: "Tượng hình quả tim với các mạch máu chủ đạo.",
+        worldview: "Điểm hội tụ toàn bộ sinh lực và ý chí tồn tại của một tổ chức."
+      },
+      {
+        char: "CHÍNH",
+        hanTu: "正",
+        soul: "Đúng đắn nguyên bản không tha hóa",
+        etymology: "Nhất (一) + Chỉ (止 - dừng lại đúng vạch chuẩn mực ban đầu).",
+        worldview: "Sự quay trở về đúng mục đích khởi thủy, cự tuyệt sự biến chất thành bộ máy tự phục vụ quan liêu."
+      },
+      {
+        char: "MỆNH",
+        hanTu: "命",
+        soul: "Mệnh lệnh ủy thác mang tính sinh tử",
+        etymology: "Bộ Khẩu (口 - lời tuyên bố) + Lệnh (令 - hiệu lệnh quyền lực từ trên cao).",
+        worldview: "Lý do tồn tại tối hậu được giao phó; hoàn thành được mệnh lệnh này thì sống, phản bội nó thì bị lịch sử xóa sổ."
+      }
+    ],
+    unifiedSynthesis: "Tước bỏ mọi lớp mỡ thừa quan liêu và kịch nghệ đạo đức: Một định chế chỉ giữ được quyền tồn tại khi quay về phụng sự phần hạt nhân sinh tử (Hạch Tâm) và thực thi trọn vẹn mệnh lệnh nguyên bản của mình (Chính Mệnh)."
   }
 ];
