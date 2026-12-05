@@ -1532,5 +1532,260 @@ window.FLASHCARDS_DATA = [
       }
     ],
     unifiedSynthesis: "Tước bỏ mọi lớp mỡ thừa quan liêu và kịch nghệ đạo đức: Một định chế chỉ giữ được quyền tồn tại khi quay về phụng sự phần hạt nhân sinh tử (Hạch Tâm) và thực thi trọn vẹn mệnh lệnh nguyên bản của mình (Chính Mệnh)."
+  },
+  {
+    id: 31,
+    date: "05/12/2026",
+    source: "Alex Karp & Mathias Döpfner (Palantir) - Listening-05-12-2026",
+    englishTerm: "Neurodivergent age",
+    phoneticOrSub: "Dị não kỷ nguyên / Thời đại thống trị của các bộ óc phi quy chuẩn",
+    quote: "This is a new playbook... or there is no playbook. Like why am I doing so well? This is a neurodivergent age and what the people had skills... so this is a different revolution...",
+    contextMechanism: "Tuyên bố sự phá sản của các mô hình quản trị tuyến tính và tư duy MBA sách vở. Thế giới biến động ở tốc độ ánh sáng khiến những bộ não tuân thủ quy chuẩn thông thường bị tê liệt; chỉ những bộ óc dị biệt, phi chuẩn tắc mới có khả năng điều hướng thực tại hỗn loạn.",
+    fieldApplication: "Thị trường tài chính và đất đai Hà Nội lúc này không còn đất cho những công thức sách vở hay tư duy MBA an toàn nữa; anh em mình đang ở trong một Dị Não Kỷ Nguyên—nơi chỉ những bộ óc có cấu trúc tư duy dị biệt, chịu được ma sát cực hạn và nhìn ra các liên kết phi quy ước mới săn được những viên ngọc thô trước khi thị trường kịp nhận thức.",
+    hanVietTerm: "DỊ NÃO KỶ NGUYÊN",
+    hanTu: "異腦紀元",
+    mermaidCode: `flowchart TD
+    D1["<b>DỊ</b><br/><i>(Mặt nạ quái kiệt phi chuẩn)</i>"] --> DN["<b>DỊ NÃO (異腦)</b><br/>Cấu trúc thần kinh đột biến, thoát ly khỏi phân phối chuẩn"]
+    D2["<b>NÃO</b><br/><i>(Khối tủy chứa thần trí trong sọ)</i>"] --> DN
+    
+    DN -- "THÍCH NGHI VÀ THỐNG TRỊ TRONG" --> KN["<b>KỶ NGUYÊN (紀元)</b><br/>Thời đại hỗn loạn phi tuyến tính mở ra trật tự mới"]
+    
+    KN --> K1["<b>KỶ</b><br/><i>(Đầu mối sợi tơ vạch chu kỳ sử)</i>"]
+    KN --> K2["<b>NGUYÊN</b><br/><i>(Khởi điểm nguyên sơ mới mẻ)</i>"]`,
+    decompressedChars: [
+      {
+        char: "DỊ",
+        hanTu: "異",
+        soul: "Mặt nạ quái kiệt phi chuẩn tắc",
+        etymology: "Bộ Điền (田 - mặt nạ quái dị trong tế lễ cổ) + Cung (廾 - hai tay nâng lên).",
+        worldview: "Sự khác biệt tận gốc rễ so với số đông bình thường, cự tuyệt khuôn mẫu giáo điều."
+      },
+      {
+        char: "NÃO",
+        hanTu: "腦",
+        soul: "Khối tủy thần trí điều phối tư duy",
+        etymology: "Bộ Nhục (⺼) + Xuyên (巛 - nếp gấp vỏ não) + Hung (囟 - hộp sọ).",
+        worldview: "Trung tâm xử lý thông tin và kiến tạo chiến lược nằm sâu bên trong hộp sọ."
+      },
+      {
+        char: "KỶ",
+        hanTu: "紀",
+        soul: "Đầu mối sợi tơ vạch ra chu kỳ lịch sử",
+        etymology: "Bộ Mịch (糸 - sợi tơ) + Kỷ (己 - bản thân, rường mối).",
+        worldview: "Cột mốc thời gian phân định ranh giới giữa thời đại cũ đã chết và thời đại mới đang lên."
+      },
+      {
+        char: "NGUYÊN",
+        hanTu: "元",
+        soul: "Cái đầu khởi thủy của vạn vật",
+        etymology: "Hai nét ngang (Nhị 二 - trời đất) trên chữ Nhi (儿 - con người đứng đầu).",
+        worldview: "Điểm khởi đầu nguyên sơ của một trật tự mới chưa từng có tiền lệ trong sách vở."
+      }
+    ],
+    unifiedSynthesis: "Khi cuốn sách hướng dẫn cũ bị xé nát, những bộ não điềm đạm chuẩn mực trở nên vô dụng; thời đại mới thuộc về những cấu trúc thần kinh dị biệt (Dị Não) đủ sức thống trị sự hỗn loạn của một chu kỳ lịch sử chưa từng có (Kỷ Nguyên)."
+  },
+  {
+    id: 32,
+    date: "05/12/2026",
+    source: "Alex Karp & Mathias Döpfner (Palantir) - Listening-05-12-2026",
+    englishTerm: "Oddly shaped IQ specimens",
+    phoneticOrSub: "Dị hình trí mẫu / Mẫu vật đột biến trí tuệ mất cân đối xã hội học",
+    quote: "And that unimaginable wealth... it's done by people that you don't really relate to. Like these are like very oddly shaped IQ specimens that you know you probably wouldn't want to have over for dinner and if they were over for dinner you have nothing to talk to them about...",
+    contextMechanism: "Từ chối các mỹ từ như 'nhà tiên phong' để dùng thuật ngữ sinh học thực nghiệm: mẫu vật (specimens) bị đột biến cục bộ. Chỉ số IQ toán học phát triển nhọn hoắt nhưng thụ cảm xã hội, văn hóa và đạo đức bị teo tóp, đặt ra mối nguy hiểm khi nắm giữ khối tài sản khổng lồ.",
+    fieldApplication: "Anh nhìn mấy cậu môi giới công nghệ hay chuyên gia phân tích dữ liệu trên sàn chứng khoán tưởng am hiểu thị trường, nhưng thực chất họ chỉ là những Dị Hình Trí Mẫu—ngồi phòng lạnh chạy mô hình thì rất giỏi, nhưng hoàn toàn mù tịt về tâm lý đám đông, phong thủy bản địa và những thỏa thuận ngầm định đoạt giá đất Hà Nội.",
+    hanVietTerm: "DỊ HÌNH TRÍ MẪU",
+    hanTu: "異形智樣",
+    mermaidCode: `flowchart TD
+    D1["<b>DỊ</b><br/><i>(Đột biến kỳ quái khác loài)</i>"] --> DH["<b>DỊ HÌNH (異形)</b><br/>Hình thái phát triển lệch lạc, nhọn hoắt một góc và teo tóp phần còn lại"]
+    D2["<b>HÌNH</b><br/><i>(Đường nét khung giàn vặn xoắn)</i>"] --> DH
+    
+    DH -- "ĐỊNH DANH SINH HỌC THỰC NGHIỆM LÀ" --> TM["<b>TRÍ MẪU (智樣)</b><br/>Mẫu vật thí nghiệm sở hữu trí tuệ toán học cực đoan"]
+    
+    TM --> T1["<b>TRÍ</b><br/><i>(Mũi tên bắn trúng đích tư duy)</i>"]
+    TM --> T2["<b>MẪU</b><br/><i>(Mẫu vật đặt trên bàn giải phẫu)</i>"]`,
+    decompressedChars: [
+      {
+        char: "DỊ",
+        hanTu: "異",
+        soul: "Biến dạng kỳ quái lệch chuẩn",
+        etymology: "Mặt nạ tế lễ dị thường (Điền 田) + Hai tay nâng (Cung 廾).",
+        worldview: "Sự phát triển lệch lạc cục bộ, xa rời hình thái cân đối tự nhiên của con người."
+      },
+      {
+        char: "HÌNH",
+        hanTu: "形",
+        soul: "Đường nét cấu trúc bề ngoài",
+        etymology: "Chữ Khai (开 - khung giàn cân đối) + Sam (彡 - nét vẽ đường viền).",
+        worldview: "Hình hài cấu trúc biểu hiện ra bên ngoài bị vặn xoắn, nhọn hoắt ở một đỉnh và khiếm khuyết ở các mặt khác."
+      },
+      {
+        char: "TRÍ",
+        hanTu: "智",
+        soul: "Trí tuệ tính toán sắc bén",
+        etymology: "Chữ Tri (知 - mũi tên bắn trúng lời nói) + Nhật (日 - ánh sáng soi chiếu).",
+        worldview: "Năng lực giải thuật toán học sắc nhọn tuyệt đối nhưng tách rời khỏi lòng trắc ẩn và văn hóa."
+      },
+      {
+        char: "MẪU",
+        hanTu: "樣",
+        soul: "Mẫu vật thực nghiệm trên bàn giải phẫu",
+        etymology: "Bộ Mộc (木) + Dương (羊) + Thủy (水) — khuôn mẫu quan sát thực nghiệm.",
+        worldview: "Giáng cấp đối tượng từ vị thế con người toàn vẹn xuống thành một mẫu vật sinh học kỳ lạ để quan sát."
+      }
+    ],
+    unifiedSynthesis: "Lột sạch lớp vỏ nhà lãnh đạo nhân bản của giới tỷ phú công nghệ: Họ thực chất là những thực thể phát triển lệch lạc mất cân đối nhân tính (Dị Hình), đóng vai trò như những mẫu vật thí nghiệm mang trí tuệ thuật toán cực đoan (Trí Mẫu)."
+  },
+  {
+    id: 33,
+    date: "05/12/2026",
+    source: "Alex Karp & Mathias Döpfner (Palantir) - Listening-05-12-2026",
+    englishTerm: "Separate but nonequal society",
+    phoneticOrSub: "Cách ly bất đẳng / Trật tự phong kiến kỹ trị tách biệt hoàn toàn",
+    quote: "We're already totally separate societies, right? It basically is, I mean it's inflammatory, but we already live in a separate but nonequal society, and then you hypercharge it with like extreme economic wealth...",
+    contextMechanism: "Bẻ ngược học thuyết pháp lý Hoa Kỳ năm 1896 ('Separate but equal') thành 'Separate but nonequal'. Phơi bày sự thật cay đắng: giới tài phiệt công nghệ đã ly khai về địa lý, văn hóa và tài sản khỏi phần còn lại, tái lập chế độ phong kiến kỹ trị mới với khoảng cách bản thể bất khả san lấp.",
+    fieldApplication: "Nhìn vào cấu trúc sở hữu bất động sản quanh trục Hồ Tây và vùng lõi Ba Đình, anh sẽ thấy Hà Nội đang vận hành như một xã hội Cách Ly Bất Đẳng—tầng lớp tinh hoa nắm giữ những quỹ đất bản vị truyền đời không thể tái tạo đã hoàn toàn tách biệt về không gian sống, tư duy và đẳng cấp tài sản so với phần còn lại của thị trường.",
+    hanVietTerm: "CÁCH LY BẤT ĐẲNG",
+    hanTu: "隔離不等",
+    mermaidCode: `flowchart TD
+    C1["<b>CÁCH</b><br/><i>(Tường thành núi đá ngăn chia)</i>"] --> CL["<b>CÁCH LY (隔離)</b><br/>Ly khai tuyệt đối về không gian sống, văn hóa và sinh học"]
+    C2["<b>LY</b><br/><i>(Chim bay xa tách đàn vĩnh viễn)</i>"] --> CL
+    
+    CL -- "XÁC LẬP TRẬT TỰ PHONG KIẾN MỚI" --> BD["<b>BẤT ĐẲNG (不等)</b><br/>Xóa bỏ hoàn toàn ảo tưởng bình đẳng cơ hội"]
+    
+    BD --> B1["<b>BẤT</b><br/><i>(Phủ định tuyệt đối không quay đầu)</i>"]
+    BD --> B2["<b>ĐẲNG</b><br/><i>(Thứ bậc thẻ tre xếp hàng ngang)</i>"]`,
+    decompressedChars: [
+      {
+        char: "CÁCH",
+        hanTu: "隔",
+        soul: "Bức tường thành ngăn chia tuyệt đối",
+        etymology: "Bộ Phụ (阝- vách núi dựng đứng) + Lịch (鬲 - chiếc đỉnh ba chân ngăn cách).",
+        worldview: "Bức tường ngăn cách vật lý và giai cấp khiến hai thế giới không bao giờ chạm mặt nhau."
+      },
+      {
+        char: "LY",
+        hanTu: "離",
+        soul: "Tách đàn bay đi không hẹn ngày về",
+        etymology: "Chữ Ly (离 - con thú kỳ lạ) + Chuy (隹 - chim bay).",
+        worldview: "Sự ly khai hoàn toàn khỏi cộng đồng chung về trường học, khu cư trú, công nghệ và vận mệnh."
+      },
+      {
+        char: "BẤT",
+        hanTu: "不",
+        soul: "Lời phủ quyết tuyệt đối",
+        etymology: "Con chim bay vút lên trời không hạ xuống mặt đất.",
+        worldview: "Sự bác bỏ không khoan nhượng đối với huyền thoại bình đẳng dân chủ."
+      },
+      {
+        char: "ĐẲNG",
+        hanTu: "等",
+        soul: "Thứ bậc thẻ tre đặt ngang hàng",
+        etymology: "Bộ Trúc (竹 - thẻ tre) + Tự (寺 - công đường pháp lý).",
+        worldview: "Thang bậc công bằng trước pháp luật và cơ hội kinh tế, thứ đã bị xé bỏ hoàn toàn bởi sự tích tụ tài sản cực đoan."
+      }
+    ],
+    unifiedSynthesis: "Đập vỡ huyền thoại bình đẳng xã hội: Giới tinh hoa công nghệ đã dựng tường thành ly khai khỏi phần còn lại của nhân loại (Cách Ly) và thiết lập một trật tự đẳng cấp phi đối xứng bất khả san lấp (Bất Đẳng)."
+  },
+  {
+    id: 34,
+    date: "05/12/2026",
+    source: "Alex Karp & Mathias Döpfner (Palantir) - Listening-05-12-2026",
+    englishTerm: "Don't believe your lying eyes",
+    phoneticOrSub: "Phủ nhãn hoặc tâm / Thao túng nhận thức ép phủ nhận thực tại",
+    quote: "The Silicon Valley line basically is don't believe your lying eyes. Okay, this doesn't work politically... And if you tell people don't believe your lying eyes, you know what they do? They protest vote... they vote for people are like 'Screw these people, I'm going to burn down the house'.",
+    contextMechanism: "Định danh kỹ thuật thao túng tâm lý tối cao (gaslighting): ép công chúng phải phủ nhận dữ liệu cảm quan thực nghiệm của chính mình (mất việc, lạm phát, rạn nứt xã hội) để tin vào tự sự giả do giới tinh hoa vẽ ra. Hệ quả tất yếu là kích hoạt cơn thịnh nộ hư vô chủ nghĩa thiêu rụi cả hệ thống.",
+    fieldApplication: "Các hội nhóm môi giới và báo cáo thị trường vẫn đang ra rả khuyên anh rằng nguồn cung căn hộ đang dồi dào và giá sẽ sớm hạ nhiệt, nhưng đấy là họ đang bảo anh Phủ Nhãn Hoặc Tâm—trong khi thực tế mắt anh thấy rõ là quỹ đất nội đô đã cạn kiệt và mỗi tuần các dự án sơ cấp lại thiết lập một đỉnh giá mới.",
+    hanVietTerm: "PHỦ NHÃN HOẶC TÂM",
+    hanTu: "否眼惑心",
+    mermaidCode: `flowchart TD
+    P1["<b>PHỦ</b><br/><i>(Miệng phủ quyết trắng trợn)</i>"] --> PN["<b>PHỦ NHÃN (否眼)</b><br/>Ép đối tượng phủ nhận bằng chứng trước mắt mình"]
+    P2["<b>NHÃN</b><br/><i>(Con mắt cảm quan nhìn thẳng sự thật)</i>"] --> PN
+    
+    PN -- "MỤC ĐÍCH THAO TÚNG LÀ" --> HT["<b>HOẶC TÂM (惑心)</b><br/>Đầu độc tâm trí, gieo rắc tự sự giả tạo rồi kích nổ phẫn nộ"]
+    
+    HT --> H1["<b>HOẶC</b><br/><i>(Vũ khí đe dọa làm mê loạn lòng người)</i>"]
+    HT --> H2["<b>TÂM</b><br/><i>(Trái tim nhận thức bị bóp méo)</i>"]`,
+    decompressedChars: [
+      {
+        char: "PHỦ",
+        hanTu: "否",
+        soul: "Lời phủ quyết trắng trợn sự thật",
+        etymology: "Chữ Bất (不 - không) đặt trên chữ Khẩu (口 - cái miệng).",
+        worldview: "Dùng quyền lực ngôn từ ép buộc đối phương phải chối bỏ sự tồn tại của thực tế khách quan."
+      },
+      {
+        char: "NHÃN",
+        hanTu: "眼",
+        soul: "Con mắt thực nghiệm nhìn thấu thực tại",
+        etymology: "Bộ Mục (目 - con mắt) + Cấn (艮 - nhìn chằm chằm đứng yên không chớp).",
+        worldview: "Dữ liệu cảm quan trực tiếp và chân thực nhất của con người trước đời sống vật chất."
+      },
+      {
+        char: "HOẶC",
+        hanTu: "惑",
+        soul: "Làm mê loạn, đánh lạc hướng tâm trí",
+        etymology: "Chữ Hoặc (或 - vùng đất bị vũ khí Qua 戈 đe dọa) đặt trên chữ Tâm (心).",
+        worldview: "Kỹ thuật gaslighting gieo rắc sự nghi ngờ vào chính lý trí của nạn nhân để dễ bề sai khiến."
+      },
+      {
+        char: "TÂM",
+        hanTu: "心",
+        soul: "Tâm thức nhận biết chân lý",
+        etymology: "Hình quả tim trung tâm điều phối cảm xúc và niềm tin.",
+        worldview: "Khi tâm thức bị lừa dối quá ngưỡng chịu đựng, nó sẽ bùng phát thành cơn thịnh nộ hủy diệt toàn bộ trật tự."
+      }
+    ],
+    unifiedSynthesis: "Sự ngạo mạn tự sát của giới tinh hoa: Dùng truyền thông ép người dân phải chối bỏ chính đôi mắt thực nghiệm của họ (Phủ Nhãn) để làm mê loạn tâm trí tập thể (Hoặc Tâm), thứ tất yếu sẽ châm ngòi cho cơn thịnh nộ thiêu rụi cả ngôi nhà."
+  },
+  {
+    id: 35,
+    date: "05/12/2026",
+    source: "Alex Karp & Mathias Döpfner (Palantir) - Listening-05-12-2026",
+    englishTerm: "Processing engines, application layers, ontology",
+    phoneticOrSub: "Cơ tầng bản thể / Kiềng ba chân kiến trúc phần mềm thực chiến",
+    quote: "First of all we don't know where it's going to go. It's these things are not deployable without processing engines, application layers, ontology, etc.",
+    contextMechanism: "Giáng đòn chí mạng vào bong bóng LLM hype: Các mô hình AI thô chỉ là thuật toán xác suất vô dụng nếu không có kiềng ba chân thực chiến gồm bộ máy xử lý (processing engines), tầng giao diện hành động (application layers) và đặc biệt là hệ thống bản thể luận (ontology) ánh xạ chính xác thực tại vật lý.",
+    fieldApplication: "Tập đoàn của anh rót tiền làm chuyển đổi số quản trị bất động sản mà chỉ mua mấy con bot AI đại trà về cắm vào thì chỉ tốn chi phí, vì toàn bộ dữ liệu dự án không thể nào vận hành nếu thiếu Cơ Tầng Bản Thể để ánh xạ chính xác dòng tiền, pháp lý từng mét vuông đất và tiến độ thi công thực địa thành một thực thể sống thống nhất.",
+    hanVietTerm: "CƠ TẦNG BẢN THỂ",
+    hanTu: "機層本體",
+    mermaidCode: `flowchart TD
+    C1["<b>CƠ</b><br/><i>(Động cơ xử lý dữ liệu tốc độ cao)</i>"] --> CT["<b>CƠ TẦNG (機層)</b><br/>Bộ máy xử lý tính toán kết hợp tầng ứng dụng hành động"]
+    C2["<b>TẦNG</b><br/><i>(Các lớp giao diện xếp chồng tác chiến)</i>"] --> CT
+    
+    CT -- "NEO ĐẬU VÀ ÁNH XẠ LÊN" --> BT["<b>BẢN THỂ (本體)</b><br/>Mô hình hóa gốc rễ thực tại vật lý thành thực thể số"]
+    
+    BT --> B1["<b>BẢN</b><br/><i>(Gốc rễ cắm sâu vào đời thực)</i>"]
+    BT --> B2["<b>THỂ</b><br/><i>(Hệ thống khung xương thống nhất)</i>"]`,
+    decompressedChars: [
+      {
+        char: "CƠ",
+        hanTu: "機",
+        soul: "Cỗ máy xử lý biến số vi tế",
+        etymology: "Bộ Mộc (木 - khung máy) + Cơ (幾 - những sợi tơ vi tế vận hành).",
+        worldview: "Động cơ tính toán (Processing engines) xử lý dòng dữ liệu khổng lồ với độ chính xác cực cao."
+      },
+      {
+        char: "TẦNG",
+        hanTu: "層",
+        soul: "Các tầng lớp giao diện hành động",
+        etymology: "Bộ Thi (尸 - kiến trúc) + Tằng (曾 - nhiều lớp chồng lên nhau).",
+        worldview: "Các lớp ứng dụng thực thi (Application layers) chuyển hóa kết quả tính toán thành quyết định cụ thể trên thực địa."
+      },
+      {
+        char: "BẢN",
+        hanTu: "本",
+        soul: "Gốc rễ vật lý của thực tại",
+        etymology: "Cây (Mộc 木) nhấn mạnh phần rễ sâu dưới lòng đất.",
+        worldview: "Thực thể đời thực (nhà máy, binh lính, vật tư, dòng tiền) làm gốc cho mọi mô hình số."
+      },
+      {
+        char: "THỂ",
+        hanTu: "體",
+        soul: "Cấu trúc bản thể luận thống nhất",
+        etymology: "Bộ Cốt (骨 - khung xương) + Lễ (豊 - quy chuẩn trang nghiêm).",
+        worldview: "Hệ thống Ontology định nghĩa mối quan hệ bản chất của vạn vật, biến phần mềm thành bản sao sống của thế giới thực."
+      }
+    ],
+    unifiedSynthesis: "Phá tan bong bóng huyền thoại AI: Thuật toán đơn lẻ hoàn toàn vô dụng ngoài thực địa nếu thiếu kiềng ba chân gồm động cơ xử lý, tầng lớp ứng dụng (Cơ Tầng) và hệ thống bản thể luận ánh xạ chính xác thế giới vật lý (Bản Thể)."
   }
 ];
